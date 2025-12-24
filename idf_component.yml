@@ -1,0 +1,6 @@
+dependencies:
+  espressif/esp-dl:
+    version: ">=0.3.0"
+  espressif/human_face_detect:
+    version: "^0.2.3"
+description: "Mô hình nhận diện cảm xúc khuôn mặt cho ESP32-S3."

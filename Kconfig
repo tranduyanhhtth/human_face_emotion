@@ -1,0 +1,9 @@
+menu "Face Emotion Configuration"
+
+    config FACE_EMOTION_MODEL_IN_FLASH_RODATA
+        bool "Store Face Emotion model in flash rodata"
+        default y
+        help
+            Lưu trữ mô hình nhận diện cảm xúc trong phân vùng dữ liệu chỉ đọc của Flash.
+
+endmenu
